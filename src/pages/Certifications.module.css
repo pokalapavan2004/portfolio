@@ -1,0 +1,58 @@
+
+.page { padding-top: 64px; padding-bottom: 100px; }
+.hero {
+  position: relative;
+  padding: 80px 0 64px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 64px;
+  overflow: hidden;
+}
+.orb {
+  position: absolute; top: -100px; right: -80px;
+  width: 500px; height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(245,158,11,0.08) 0%, transparent 65%);
+  pointer-events: none;
+}
+.grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; }
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: var(--t);
+}
+.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-card); }
+.cardviolet:hover { border-color: var(--v-border); background: var(--v-dim); }
+.cardcyan:hover   { border-color: var(--c-border); background: var(--c-dim); }
+.cardgreen:hover  { border-color: rgba(16,185,129,0.3); background: rgba(16,185,129,0.05); }
+.cardorange:hover { border-color: rgba(245,158,11,0.3); background: rgba(245,158,11,0.05); }
+
+.cardTop { display: flex; align-items: center; justify-content: space-between; }
+.emoji { font-size: 1.5rem; }
+
+.type {
+  font-size: 0.65rem; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 3px 9px; border-radius: 100px; border: 1px solid;
+}
+.typeviolet { color: var(--v-light); background: var(--v-dim); border-color: var(--v-border); }
+.typecyan   { color: var(--c-light); background: var(--c-dim); border-color: var(--c-border); }
+.typegreen  { color: #10B981; background: var(--green-dim); border-color: rgba(16,185,129,0.25); }
+.typeorange { color: var(--yellow); background: rgba(245,158,11,0.08); border-color: rgba(245,158,11,0.25); }
+
+.title { font-size: 0.88rem; font-weight: 700; color: var(--text-1); line-height: 1.35; flex: 1; }
+.issuer { font-size: 0.78rem; color: var(--v-light); font-weight: 600; }
+.footer {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 0.72rem; color: var(--text-4);
+  padding-top: 10px; border-top: 1px solid var(--border);
+}
+.footer svg { color: var(--v-light); }
+
+@media (max-width: 1024px) { .grid { grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 640px)  { .grid { grid-template-columns: 1fr; } }
