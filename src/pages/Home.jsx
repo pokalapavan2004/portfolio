@@ -6,10 +6,10 @@ import { projects } from '../data/projects'
 import styles from './Home.module.css'
 
 const stats = [
-  { num: '5+',   label: 'Projects' },
-  { num: '2x',   label: 'AWS Certified' },
+  { num: '5+', label: 'Projects' },
+  { num: '2x', label: 'AWS Certified' },
   { num: '8.26', label: 'CGPA' },
-  { num: '3',    label: 'Internships' },
+  { num: '3', label: 'Internships' },
 ]
 
 const techStack = [
@@ -73,11 +73,11 @@ export default function Home() {
           {/* Socials */}
           <div className={styles.socials}>
             <a href="https://github.com/pokalapavan2004" target="_blank" rel="noopener noreferrer"
-               className={styles.socialBtn} aria-label="GitHub">
+              className={styles.socialBtn} aria-label="GitHub">
               <GithubIcon size={15} /> GitHub
             </a>
-            <a href="https://www.linkedin.com/in/pavan-pokala-180154306/" target="_blank" rel="noopener noreferrer"
-               className={styles.socialBtn} aria-label="LinkedIn">
+            <a href="https://www.linkedin.com/in/pavan-pokala/" target="_blank" rel="noopener noreferrer"
+              className={styles.socialBtn} aria-label="LinkedIn">
               <LinkedinIcon size={15} /> LinkedIn
             </a>
             <a href="mailto:23JR1A12G8@gmail.com" className={styles.socialBtn} aria-label="Email">
@@ -266,12 +266,12 @@ export default function Home() {
                       View Project
                     </Link>
                     <a href={p.githubUrl} target="_blank" rel="noopener noreferrer"
-                       className={styles.iconBtn} aria-label="GitHub">
+                      className={styles.iconBtn} aria-label="GitHub">
                       <GithubIcon size={14} />
                     </a>
                     {p.liveUrl && (
                       <a href={p.liveUrl} target="_blank" rel="noopener noreferrer"
-                         className={`${styles.iconBtn} ${styles.iconBtnLive}`} aria-label="Live">
+                        className={`${styles.iconBtn} ${styles.iconBtnLive}`} aria-label="Live">
                         <ExternalLink size={14} />
                       </a>
                     )}
